@@ -59,9 +59,9 @@ jobs:
         run: |
           jar=iliekguns67-client-opt-2.0.0-poc.jar
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null; then
-            gh release upload "$TAG" "$jar" --repo "$GITHUB_REPOSITORY"
+            gh release upload "$TAG" "$jar" --clobber --repo "$GITHUB_REPOSITORY"
           else
             gh release create "$TAG" "$jar" --repo "$GITHUB_REPOSITORY" \
-              --verify-tag --draft --prerelease --title "$TAG" \
+              --verify-tag --prerelease --title "$TAG" \
               --notes 'Personal proof of concept for Minecraft 1.21.1 and NeoForge 21.1.269.'
           fi
