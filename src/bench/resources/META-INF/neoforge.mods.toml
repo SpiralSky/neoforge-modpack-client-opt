@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[4,5)"
+license="MIT"
+clientSideOnly=true
+[[mods]]
+modId="worldprobe"
+version="0.2.0"
+displayName="World Probe"
+[[mixins]]
+config="probe.mixins.json"

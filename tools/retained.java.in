@@ -1,0 +1,45 @@
+@Pseudo @Mixin(targets="com.tacz.guns.client.renderer.block.GunSmithTableRenderer",remap=false)
+abstract class PlacedTable {
+    @WrapOperation(method="lambda$render$0",at=@At(value="INVOKE",target="@PLACED@"),require=0)
+    private static void opt$placed(BedrockModel model,PoseStack pose,ItemDisplayContext ctx,RenderType type,
+            int light,int overlay,Operation<Void> original) {
+        Object previous=Retained.beginTable(model,type);
+        try { original.call(model,pose,ctx,type,light,overlay); }
+        finally { Retained.endTable(previous); }
+    }
+}
+
+@Pseudo @Mixin(targets="com.tacz.guns.client.renderer.item.GunSmithTableItemRenderer",remap=false)
+abstract class TableScope {
+    @WrapOperation(method="lambda$renderByItem$0",at=@At(value="INVOKE",target="@TABLE@"),require=0)
+    private static void opt$table(BedrockModel model,PoseStack pose,ItemDisplayContext ctx,RenderType type,
+            int light,int overlay,MultiBufferSource src,Operation<Void> original) {
+        Object previous=Retained.beginTable(model,type);
+        try { original.call(model,pose,ctx,type,light,overlay,src); }
+        finally { Retained.endTable(previous); }
+    }
+}
+
+@Pseudo @Mixin(targets="com.tacz.guns.client.model.bedrock.BedrockModel",remap=false)
+abstract class TableDraw {
+    @Shadow protected List<com.tacz.guns.client.model.IFunctionalRenderer> delegateRenderers;
+    @Shadow protected com.tacz.guns.client.model.IFunctionalRenderer particleWindowRenderer;
+    @WrapOperation(method="@FULL@",at=@At(value="INVOKE",target="@PART@"),require=0)
+    private void opt$part(BedrockPart part,PoseStack pose,ItemDisplayContext ctx,VertexConsumer out,
+            int light,int overlay,float r,float g,float b,float a,MultiBufferSource src,Operation<Void> original) {
+        if (Retained.tableActive(this) && particleWindowRenderer==null
+                && delegateRenderers.isEmpty() && r==1 && g==1 && b==1 && a==1)
+            TableParts.emit(part,pose,ctx,out,light,overlay,r,g,b,a,src,original);
+        else original.call(part,pose,ctx,out,light,overlay,r,g,b,a,src);
+    }
+}
+
+@Pseudo @Mixin(targets="mekanism.client.render.item.block.RenderEnergyCubeItem",remap=false)
+abstract class CubeDraw {
+    @WrapOperation(method="renderByItem",at=@At(value="INVOKE",target="@CUBE@"),require=0)
+    private void opt$cube(@Coerce Object owner,ItemStack item,ItemDisplayContext ctx,PoseStack pose,
+            MultiBufferSource src,int light,int overlay,ModelData data,Operation<Void> original) {
+        if (Retained.cubeActive(src)) CubeShell.emit(owner,item,ctx,pose,src,light,overlay,data,original);
+        else original.call(owner,item,ctx,pose,src,light,overlay,data);
+    }
+}

@@ -1,0 +1,78 @@
+{
+  "Immersive-Vehicles-1.21.1-25.0.0.jar": {
+    "sha256": "97066ed9a36947ba4cd123b43d8414888b6e0fb3a856b35cc627856ef6cda036",
+    "url": "https://cdn.modrinth.com/data/BCzBuhJ5/versions/pape86EI/Immersive-Vehicles-1.21.1-25.0.0.jar"
+  },
+  "MTR-neoforge-4.1.0-beta.2+1.21.1.jar": {
+    "sha256": "ff2b753d03f2bcc000d053a9014e4250c8ba720daa9b69b6899fe7dc26be1efa",
+    "url": "https://cdn.modrinth.com/data/XKPAmI6u/versions/9SDO8rYc/MTR-neoforge-4.1.0-beta.2%2B1.21.1.jar"
+  },
+  "Mekanism-1.21.1-10.7.20.86.jar": {
+    "sha256": "b0d02064d44af822a25df3c95a9bef976ce31594f1cbc030e8e923dbaf544af0",
+    "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/FySlQ9qE/Mekanism-1.21.1-10.7.20.86.jar"
+  },
+  "SBW-Drone-Warfare-1.21.1-NeoForge-1.0.6.jar": {
+    "sha256": "411c61c05450249bbde15f0153a74ea075336ae4a2f459b19b3c01e4c995801c",
+    "url": "https://cdn.modrinth.com/data/WG6tgfJf/versions/NeM3aBVy/SBW-Drone-Warfare-1.21.1-NeoForge-1.0.6.jar"
+  },
+  "appliedenergistics2-19.2.20.jar": {
+    "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
+    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar"
+  },
+  "create-1.21.1-6.0.10.jar": {
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+  },
+  "curios-neoforge-9.6.1-1.21.1.jar": {
+    "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar"
+  },
+  "emi-1.1.24+1.21.1+neoforge.jar": {
+    "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
+    "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar"
+  },
+  "entityculling-neoforge-1.12.3-mc1.21.1.jar": {
+    "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+  },
+  "geckolib-neoforge-1.21.1-4.9.6.jar": {
+    "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+  },
+  "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar": {
+    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+  },
+  "kotlinforforge-5.14.0-all.jar": {
+    "sha256": "129427a4edd2e9863b501ca71b0ced8b3234df3259db97650b17e00e4da04c88",
+    "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/v0NdfFtE/kotlinforforge-5.14.0-all.jar"
+  },
+  "sodium-extra-neoforge-0.9.7-mc1.21.1.jar": {
+    "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar"
+  },
+  "sodium-neoforge-0.8.15-mc1.21.1.jar": {
+    "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
+  },
+  "superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar": {
+    "sha256": "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535",
+    "url": "https://cdn.modrinth.com/data/Cd3DYqzn/versions/izD7dnxq/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar"
+  },
+  "superbwarfaredronehud-1.21.1-neoforge-2.2.jar": {
+    "sha256": "9bb0d64a672a104f43aefec64fe0f13fad4197d7fc468a14c8c408ce483d44c7",
+    "url": "https://cdn.modrinth.com/data/gMabm9O1/versions/IaJ75IRr/superbwarfaredronehud-1.21.1-neoforge-2.2.jar"
+  },
+  "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar": {
+    "sha256": "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1",
+    "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
+  },
+  "xaerominimap-neoforge-1.21.1-26.6.0.jar": {
+    "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+  },
+  "xaeroworldmap-neoforge-1.21.1-1.47.0.jar": {
+    "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+  }
+}

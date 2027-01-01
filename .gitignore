@@ -1,0 +1,27 @@
+.gradle/
+build/
+*.jfr
+
+# Local tooling, credentials and interpreter caches
+/.agents/
+/.aws/
+/.codex/
+/.scratch/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Client and benchmark output
+/config/iliekguns67-opt.properties
+/logs/
+/crash-reports/
+/saves/
+/screenshots/
+/options.txt
+/servers.dat*
+*.log
+*.jfr.gz
