@@ -134,8 +134,6 @@ public final class Adapters implements IMixinConfigPlugin {
             if (!SkyPatch.apply(node)) System.err.println("OPT skipped changed binding SkySampler");
             else if (HotCaches.COUNT) System.out.println("OPT applied SkySampler");
         }
-        if (mixin.endsWith(".FogCubicSamplerHooks") && shouldApplyMixin(name, mixin))
-            reportBinding("FogCubicSamplerHooks", FogCubicSamplerPatch.apply(node));
         if (mixin.endsWith(".SbwResolverHooks") && shouldApplyMixin(name, mixin))
             reportBinding("SbwResolverHooks " + name, SbwResolverNoToStringPatch.apply(node));
         if (mixin.endsWith(".DroneHudHooks") && flag("droneHudKey"))
@@ -174,6 +172,8 @@ public final class Adapters implements IMixinConfigPlugin {
             System.err.println("OPT curioKey skipped changed Curios bytecode");
         if (simple.equals("OcclusionArgsHooks"))
             reportBinding(simple, OcclusionArgsPatch.apply(node));
+        if (mixin.endsWith(".FogCubicSamplerHooks") && shouldApplyMixin(name, mixin))
+            reportBinding("FogCubicSamplerHooks", FogCubicSamplerPatch.apply(node));
         if (mixin.endsWith(".Round3Hooks")) FramePacingPatch.apply(node,flag("framePacing"),legacyProbe());
         if (mixin.endsWith(".MinimapFboHooks")) MinimapFboPatch.apply(node);
         if (mixin.endsWith(".RegionHooks") || mixin.endsWith(".RegionOwner")) RegionPatch.apply(node);

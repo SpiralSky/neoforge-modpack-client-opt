@@ -4,7 +4,7 @@ from pathlib import Path
 import tomllib
 import zipfile
 
-client_jar = Path('build/libs/iliekguns67-client-opt-2.0.0-poc.jar')
+client_jar = Path('build/libs/iliekguns67-client-opt-2.0.1-poc.jar')
 
 with zipfile.ZipFile(client_jar) as jar:
     metadata = tomllib.loads(jar.read('META-INF/neoforge.mods.toml').decode())
@@ -16,7 +16,7 @@ with zipfile.ZipFile(client_jar) as jar:
                for name in ('CurioKeyPatch','CurioKey','CurioKey$Parts','SpritePatch','SpriteWalk','TailPatch','kitd/TailPhaseProbe','SkyPatch','CubicSamplerFast','FogCubicSamplerPatch','SbwResolverNoToStringPatch','OcclusionArgsPatch','DroneHudPatch','XaeroHeightPatch','LazyXaeroHeights'))
     assert all(f.startswith('dev/spiral/opt/') for f in jar.namelist() if f.endswith('.class'))
     print('Client-only Mixin list:', ', '.join(config['client']))
-    assert metadata['mods'][0]['version'] == '2.0.0-poc'
+    assert metadata['mods'][0]['version'] == '2.0.1-poc'
     assert 'assets/quark/models/tiny_potato.json' not in jar.namelist()
     assert not any(f.endswith(("/VeilShaderLookupCache.class", "/RegistryContainsFast.class", "/PlayerInfoEpochCache.class")) for f in jar.namelist())
     assert jar.testzip() is None

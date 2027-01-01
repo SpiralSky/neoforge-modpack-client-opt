@@ -1,5 +1,5 @@
 plugins { id 'java' }
-version = '2.0.0-poc'
+version = '2.0.1-poc'
 java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
 
 // CI stages the same Maven layout in a disposable directory.

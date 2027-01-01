@@ -39,7 +39,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: iliekguns67-client-opt
-          path: build/libs/iliekguns67-client-opt-2.0.0-poc.jar
+          path: build/libs/iliekguns67-client-opt-2.0.1-poc.jar
           if-no-files-found: error
 
   release:
@@ -57,7 +57,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ github.ref_name }}
         run: |
-          jar=iliekguns67-client-opt-2.0.0-poc.jar
+          jar=iliekguns67-client-opt-2.0.1-poc.jar
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null; then
             gh release upload "$TAG" "$jar" --clobber --repo "$GITHUB_REPOSITORY"
           else
